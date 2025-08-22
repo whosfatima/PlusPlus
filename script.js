@@ -9,10 +9,11 @@ button.addEventListener("click", () => {
     let split = input.value.split("");
     let number = split.map(Number);
 
-    let sum = 0;
-    for (let i = 0; i < number.length; i++) {
-      sum += number[i];
-    }
+    // let sum = 0;
+    // for (let i = 0; i < number.length; i++) {
+    //   sum += number[i];
+    // }
+    let sum = number.reduce((acc, cur) => acc + cur,0);
     para.textContent = sum;
   }
 });
