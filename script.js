@@ -6,12 +6,12 @@ button.addEventListener("click", () => {
   if (input.value === "") {
     para.textContent = "nope";
   } else {
-    let spalut = input.value.split("");
-    let numberss = spalut.map(Number);
+    let split = input.value.split("");
+    let number = split.map(Number);
 
     let sum = 0;
-    for (let i = 0; i < numberss.length; i++) {
-      sum += numberss[i];
+    for (let i = 0; i < number.length; i++) {
+      sum += number[i];
     }
     para.textContent = sum;
   }
@@ -20,12 +20,12 @@ button.addEventListener("click", () => {
 // button.addEventListener(('click'), () => plusPlus(input, para));
 
 // let plusPlus= (num, para) => {
-//   let spalut = num.value.split("");
-//   let numberss = spalut.map(Number);
+//   let split = num.value.split("");
+//   let number = split.map(Number);
 
 //   let sum = 0;
-//   for (let i = 0; i < numberss.length; i++) {
-//     sum += numberss[i];
+//   for (let i = 0; i < number.length; i++) {
+//     sum += number[i];
 //   }
 //   para.textContent = sum;
 // }
